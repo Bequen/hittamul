@@ -1,0 +1,22 @@
+<html xmlns:y="hittamul.controls" xmlns:dt="datagrid">
+    <y:def ns="hittamul.controls" name="test" params="how who">
+        <p>hello {{$.how}} {{$.who}}</p>
+    </y:def>
+
+    <y:map source="$.items[*]" as="i">
+        <p>{{$.i.name}}</p>
+        <y:test how="nice" who="{{$.i.name}}"/>
+    </y:map>
+
+    <!-- <x:Form endpoint="/trips" method="POST"/> -->
+    
+    <!-- <dt:DataGrid source="/trips" check-interval="30"> -->
+    <!--     <dt:ColumnNameMapping column="desc" label="Shop Item Description"/> -->
+    <!--     <dt:ColumnSettings column="desc"> -->
+    <!--         <dt:DisableSort/> -->
+    <!--         <dt:DisableFilter/> -->
+    <!--     </dt:ColumnSettings> -->
+    <!--     <dt:PagingConfig perPage="50"/> -->
+    <!-- </dt:DataGrid> -->
+</html>
+

@@ -1,0 +1,12 @@
+[package]
+name = "hittamul"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version="4.5.48", features=["derive"]}
+roxmltree = "=0.18.1"
+serde_json = "1.0.145"
+jsonpath-rust = { path="./external/jsonpath-rust/" } 
+regex = "1.11.3"
+
